@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cloud Application</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .header {
+            background: linear-gradient(135deg, #4285f4, #34a853);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .content {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .feature-box {
+            background: #e8f0fe;
+            padding: 15px;
+            margin: 15px 0;
+            border-left: 4px solid #4285f4;
+            border-radius: 4px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+            font-size: 14px;
+        }
+        button {
+            background-color: #4285f4;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #3367d6;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🚀 Welcome to My Cloud App!</h1>
+        <p>Successfully hosted on Google Cloud Platform</p>
+    </div>
+
+    <div class="content">
+        <h2>About This Application</h2>
+        <p>This is a simple web application demonstrating cloud deployment capabilities.</p>
+        
+        <div class="feature-box">
+            <h3>✨ Features</h3>
+            <ul>
+                <li>Hosted on Google Cloud Platform</li>
+                <li>Fully responsive design</li>
+                <li>Scalable cloud infrastructure</li>
+                <li>Automatic load handling</li>
+            </ul>
+        </div>
+
+        <div class="feature-box">
+            <h3>🛠️ Technology Stack</h3>
+            <ul>
+                <li>HTML5 & CSS3</li>
+                <li>Google Cloud Platform</li>
+                <li>Cloud Shell Deployment</li>
+                <li>Python HTTP Server</li>
+            </ul>
+        </div>
+
+        <h3>Click the button below:</h3>
+        <button onclick="showMessage()">Click Me!</button>
+        <p id="message" style="display: none; color: green; font-weight: bold; margin-top: 10px;">
+            ✅ Congratulations! Your cloud application is working perfectly!
+        </p>
+    </div>
+
+    <div class="footer">
+        <p>Deployed on: <span id="current-date"></span></p>
+        <p>Powered by Google Cloud Platform</p>
+    </div>
+
+    <script>
+        // Display current date
+        document.getElementById('current-date').textContent = new Date().toLocaleDateString();
+        
+        // Button click function
+        function showMessage() {
+            document.getElementById('message').style.display = 'block';
+        }
+        
+        // Add some interactive effects
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Cloud application loaded successfully!');
+        });
+    </script>
+</body>
+</html>
